@@ -42,6 +42,14 @@ Android 7 or newer, 64-bit ARM (practically every phone from the last years).
 
 Updates install over the previous version; your presets, rules and history stay.
 
+Every release is signed with the same key. To check that an APK comes from this repository, compare its signing
+certificate (e.g. with [AppVerifier](https://github.com/soupslurpr/AppVerifier) or `apksigner verify --print-certs`)
+with this SHA-256 fingerprint:
+
+```
+23:07:5C:74:D4:8E:29:5C:F4:22:09:C7:90:0A:34:8C:7F:C8:89:77:23:28:01:23:45:28:C1:9E:F6:64:7F:D8
+```
+
 ## Using it
 
 - **Links:** paste one, or share it from YouTube, a browser or any other app (**Share → yt-dlp-gui**).
